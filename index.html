@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prodigy Infotech | Responsive Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Prodigy home">
+        <span class="brand-mark">P</span>
+        <span>Prodigy</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#features">Features</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Task-01</p>
+        <h1>Responsive Landing Page</h1>
+        <p class="hero-copy">
+          A polished web experience with a fixed navigation menu that reacts to scroll and hover interactions.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="button primary">Explore Services</a>
+          <a href="#contact" class="button secondary">Start a Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">Interactive</p>
+        <h2>Designed for every screen</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Fixed Navigation</h3>
+          <p>The menu remains available across the page, so visitors can jump between sections quickly.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Scroll Feedback</h3>
+          <p>The header changes style after scrolling, giving the interface a clear sense of movement.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Hover States</h3>
+          <p>Menu links respond on hover with color and background changes for a more tactile feel.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="services">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h2>Modern pages that feel fast, clear, and intentional.</h2>
+      </div>
+      <div class="service-list">
+        <p>Responsive layout implementation</p>
+        <p>Interactive navigation behavior</p>
+        <p>Clean section-based content structure</p>
+        <p>Accessible mobile menu controls</p>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">About</p>
+      <h2>Built with HTML, CSS, and JavaScript</h2>
+      <p>
+        This landing page uses semantic HTML for structure, CSS for responsive styling, and JavaScript for scroll and menu interactions.
+      </p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Ready to build something useful?</h2>
+      <a href="mailto:hello@example.com" class="button primary">Contact Us</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
